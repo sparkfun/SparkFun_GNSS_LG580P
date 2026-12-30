@@ -87,9 +87,9 @@ When connecting the Quad-band GNSS RTK breakout board to other products, users s
 	**1**<br>
 	*(Left Side)*
 </td>
-<th align="center">2</td>
-<th align="center">3</td>
-<th align="center">4</td>
+<th align="center">2</th>
+<th align="center">3</th>
+<th align="center">4</th>
 </tr>
 <tr>
 <th>Label</th>

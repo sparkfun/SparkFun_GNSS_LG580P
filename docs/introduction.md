@@ -1,5 +1,5 @@
 <figure markdown>
-![Hookup Guide - Thumbnail](./assets/img/banner-hookup_guide.png)
+![Hookup Guide - Thumbnail](./assets/img/banner-hookup_guide.png){ width="650px" }
 </figure>
 
 ---

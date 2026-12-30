@@ -149,7 +149,7 @@ Once the USB driver is installed:
 
 		---
 
-		[:octicons-download-16:{ .heart } Download Page for <code>CH343SER.EXE</code>](https://www.wch-ic.com/downloads/CH343SER_EXE.html){ .md-button .md-button--primary target="blank" }
+		[:octicons-download-16:{ .heart } Download Page for `CH343SER.EXE`](https://www.wch-ic.com/downloads/CH343SER_EXE.html){ .md-button .md-button--primary target="blank" }
 
 
 	-   :material-apple: **MacOS**
@@ -571,7 +571,7 @@ The LG580P GNSS features several peripheral interfaces and I/O pins. Some of the
 		The UART ports have the following configuration settings:
 
 		- Logic Level: **3.3V**
-		- Baudrate: 9600bps, 115200bps, 230400bps, 460800bps, 921600bps, and 3000000bps 
+		- Baudrate: 9600bps, 115200bps, 230400bps, 460800bps, 921600bps, and 3000000bps
 		- Data Bits: 8
 		- Parity: No
 		- Stop Bits: 1
